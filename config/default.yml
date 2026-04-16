@@ -1,0 +1,5 @@
+package:
+  imageName: {{__name__}}
+  imageIndexFilePath: ./build/index.js
+  outputFolder: ./deploy
+  
