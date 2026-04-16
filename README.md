@@ -83,8 +83,8 @@ Once the agent is live on `http://localhost:8083`, simply open either of these H
 ### 🖼️ Live Previews
 Here is the microservice successfully routing distinct inference requests directly through the local mimOE Edge Node outputs:
 
-| Standard Edge Agent | Hermione Granger Agent |
-| :---: | :---: |
-| ![Default Agent](./docs/default_agent.png) | ![Hermione Agent](./docs/hermione_agent.png) |
+| Standard Edge Agent | Hermione Granger Agent | Platform Deployment |
+| :---: | :---: | :---: |
+| ![Default Agent](./docs/default_agent.png) | ![Hermione Agent](./docs/hermione_agent.png) | ![Studio / Deployment](./docs/studio_deployment.png) |
 
 Enjoy!
